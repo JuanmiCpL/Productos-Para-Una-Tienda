@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CasoUno": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
